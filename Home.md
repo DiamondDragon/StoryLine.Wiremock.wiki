@@ -4,4 +4,4 @@ The following projects may be also useful during development of tests using **St
 * [StoryLine.Rest](https://www.nuget.org/packages/StoryLine.Rest/) provides set of actions and expectations which allow to define HTTP requests and HTTP response expectations using fluent syntax.
 * [StoryLine.Utils](https://www.nuget.org/packages/StoryLine.Utils/) contains set of helper actions and expectations which can simplify such activities as artifact expectation development, waiting for results, transformation of artifacts and etc.
 
-Please fine more details regarding **StoryLine.Wiremock** on the next pages of wiki.
+Please fine more details regarding **StoryLine.Wiremock** on the next pages of wiki. Working example can be found in [Examples](https://github.com/DiamondDragon/StoryLine.Wiremock/tree/master/Examples) folder of repository.
