@@ -7,8 +7,7 @@ So typical stub definition looks as follows:
                 .When()
                     .Performs<MockHttpRequest>(x => x
                         .Request(req => req
-                            .Path()
-                                .EqualsTo("/xxx")
+                            .Url("/xxx")
                             .Method("GET"))
                         .Response(res => res
                             .Status(200)
@@ -19,7 +18,6 @@ So typical stub definition looks as follows:
 ## Request()
 The following configuration methods are available in `MockHttpRequest` action:
 * `Method()` specifies HTTP method of expected request.
-* `Path()` defines patterns used to match path part of request.
 * `Url()` filters request by path and query matching provided pattern.
 * `Header()` defines headers which must present in matching request.
 * `QueryParam()` defines query parameter which must present in request url.
