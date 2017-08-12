@@ -18,7 +18,7 @@ So typical stub definition looks as follows:
 ## Request()
 The following configuration methods are available in `MockHttpRequest` action:
 * `Method()` specifies HTTP method of expected request.
-* `Url()` filters request by path and query matching provided pattern. There other url matching predicates which are described here [http://wiremock.org/docs/request-matching/](request matching).
+* `Url()` filters request by path and query matching provided pattern. There other url matching predicates which are described here [request matching](http://wiremock.org/docs/request-matching/).
 * `Header()` defines headers which must present in matching request.
 * `QueryParam()` defines query parameter which must present in request url.
 * `Body()` defines text body which matches incoming request. 
